@@ -1,0 +1,18 @@
+﻿ALUNO: Gabriel Aracema
+DATA: 28/10/2026
+
+ATIVIDADE: Docker Getting Started
+
+COMANDOS EXECUTADOS EM ORDEM:
+
+1. cd C:\Users\041563905\vemser-18\02-docker\02-task-final
+2. git clone https://github.com/docker/getting-started-todo-app.git .
+3. Copy-Item compose.yaml docker-compose.yml
+4. docker info
+5. docker compose -f docker-compose.yml up --build -d
+6. docker compose -f docker-compose.yml ps
+7. docker compose -f docker-compose.yml logs --tail=50
+8. docker compose -f docker-compose.yml config
+9. docker logs 02-task-final-proxy-1
+10. curl.exe -I http://localhost
+11. docker inspect 02-task-final-proxy-1 --format "{{json .State}}"
