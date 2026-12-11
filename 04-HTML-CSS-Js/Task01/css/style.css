@@ -1,0 +1,493 @@
+:root {
+    --azul: #12304a;
+    --verde: #087f72;
+    --verde-escuro: #056258;
+    --fundo: #f5f8fa;
+    --branco: #ffffff;
+    --texto: #243746;
+    --borda: #cbd5dc;
+    --fonte-escala: 1;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    font-size: calc(100% * var(--fonte-escala));
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    min-height: 100dvh;
+    display: flex;
+    flex-direction: column;
+    background: var(--fundo);
+    color: var(--texto);
+    font-family: "Nunito Sans", sans-serif;
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+main {
+    flex: 1;
+}
+
+.container {
+    width: min(1100px, calc(100% - 32px));
+    margin: 0 auto;
+}
+
+p {
+    max-width: 65ch;
+}
+
+h1,
+h2,
+h3 {
+    color: var(--azul);
+    line-height: 1.25;
+}
+
+a {
+    color: var(--verde-escuro);
+    font-weight: 700;
+}
+
+a:hover {
+    text-decoration-thickness: 2px;
+}
+
+button,
+input,
+select,
+textarea {
+    font: inherit;
+}
+
+button,
+a,
+input,
+select,
+textarea {
+    outline-offset: 4px;
+}
+
+:focus-visible {
+    outline: 3px solid #8a5200;
+    outline-offset: 4px;
+}
+
+.skip-link {
+    position: absolute;
+    top: -100px;
+    left: 12px;
+    z-index: 1000;
+    padding: 12px 18px;
+    background: var(--azul);
+    color: var(--branco);
+}
+
+.skip-link:focus {
+    top: 12px;
+}
+
+.site-header {
+    background: var(--branco);
+    border-bottom: 1px solid var(--borda);
+}
+
+.header-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 18px 0;
+}
+
+.logo {
+    width: 200px;
+    height: auto;
+}
+
+.nav-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 22px;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+.nav-list a {
+    text-decoration: none;
+}
+
+.nav-list a[aria-current="page"] {
+    color: var(--azul);
+    text-decoration: underline;
+    text-decoration-thickness: 3px;
+    text-underline-offset: 6px;
+}
+
+.accessibility-bar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 12px;
+    background: #e8f1f3;
+}
+
+.accessibility-bar button,
+.button {
+    min-height: 44px;
+    padding: 9px 16px;
+    border: 2px solid var(--verde);
+    border-radius: 8px;
+    background: var(--verde);
+    color: var(--branco);
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.accessibility-bar button:hover,
+.button:hover {
+    background: var(--verde-escuro);
+    border-color: var(--verde-escuro);
+}
+
+.button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+}
+
+.hero {
+    padding: 0;
+}
+
+.hero-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 32px;
+    padding: 48px 0;
+}
+
+.hero-text h1 {
+    font-size: clamp(2rem, 4vw, 3rem);
+}
+
+.hero-image {
+    margin: 0;
+}
+
+.hero-image img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 16px;
+}
+
+.hero-image figcaption {
+    margin-top: 8px;
+    font-size: 0.9rem;
+}
+
+.imagem-filtrada {
+    filter: grayscale(100%) contrast(120%);
+}
+
+.section {
+    padding: 40px 0;
+}
+
+.section-description {
+    margin-bottom: 24px;
+}
+
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.info-card {
+    padding: 24px;
+    background: var(--branco);
+    border: 1px solid var(--borda);
+    border-radius: 12px;
+}
+
+.info-card h3 {
+    margin-top: 0;
+}
+
+.info-card a {
+    display: inline-block;
+    margin-top: 10px;
+}
+
+.page-intro {
+    padding: 40px 0;
+    background: #e8f1f3;
+}
+
+.emergency-section {
+    padding: 32px 0;
+    background: #e4f2ef;
+}
+
+.emergency-note {
+    font-size: 0.9rem;
+}
+
+.table-section {
+    padding: 40px 0;
+}
+
+.table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    margin: 24px 0;
+}
+
+table {
+    width: 100%;
+    min-width: 650px;
+    border-collapse: collapse;
+    background: var(--branco);
+}
+
+caption {
+    padding: 12px;
+    color: var(--azul);
+    font-weight: 700;
+    text-align: left;
+}
+
+th,
+td {
+    padding: 14px;
+    border: 1px solid var(--borda);
+    text-align: left;
+}
+
+thead th {
+    background: var(--azul);
+    color: var(--branco);
+}
+
+tbody th {
+    background: #e8f1f3;
+    color: var(--azul);
+}
+
+.table-note,
+.required-note {
+    font-size: 0.9rem;
+}
+
+.form-section {
+    max-width: 750px;
+    margin: 40px auto;
+    padding: 28px;
+    background: var(--branco);
+    border: 1px solid var(--borda);
+    border-radius: 12px;
+}
+
+form fieldset {
+    margin: 24px 0;
+    padding: 20px;
+    border: 1px solid var(--borda);
+    border-radius: 8px;
+}
+
+form legend {
+    padding: 0 8px;
+    color: var(--azul);
+    font-weight: 700;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+form label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 700;
+}
+
+form input,
+form select,
+form textarea {
+    width: 100%;
+    min-height: 44px;
+    padding: 10px;
+    border: 1px solid #687985;
+    border-radius: 6px;
+    background: var(--branco);
+    color: var(--texto);
+}
+
+form textarea {
+    min-height: 130px;
+    resize: vertical;
+}
+
+form small {
+    display: block;
+    margin-top: 5px;
+}
+
+form button[type="submit"] {
+    min-height: 48px;
+    padding: 12px 24px;
+    border: 0;
+    border-radius: 8px;
+    background: var(--verde);
+    color: var(--branco);
+    font-weight: 700;
+    cursor: pointer;
+}
+
+form button[type="submit"]:hover {
+    background: var(--verde-escuro);
+}
+
+#mensagem-formulario {
+    margin-top: 16px;
+    font-weight: 700;
+}
+
+.contact-information {
+    padding: 32px 0;
+}
+
+.site-footer {
+    margin-top: 40px;
+    padding: 28px 0;
+    background: var(--azul);
+    color: var(--branco);
+}
+
+.site-footer h2,
+.site-footer h3 {
+    color: var(--branco);
+}
+
+.site-footer a {
+    color: var(--branco);
+}
+
+body.alto-contraste {
+    background: #000000;
+    color: #ffffff;
+}
+
+body.alto-contraste h1,
+body.alto-contraste h2,
+body.alto-contraste h3,
+body.alto-contraste p,
+body.alto-contraste label,
+body.alto-contraste small,
+body.alto-contraste legend,
+body.alto-contraste caption {
+    color: #ffffff;
+}
+
+body.alto-contraste a {
+    color: #ffff00;
+}
+
+body.alto-contraste .site-header,
+body.alto-contraste .info-card,
+body.alto-contraste .form-section,
+body.alto-contraste table,
+body.alto-contraste .page-intro,
+body.alto-contraste .emergency-section {
+    background: #000000;
+    color: #ffffff;
+    border-color: #ffffff;
+}
+
+body.alto-contraste .accessibility-bar {
+    background: #222222;
+    color: #ffffff;
+}
+
+body.alto-contraste .accessibility-bar button,
+body.alto-contraste .button,
+body.alto-contraste form button[type="submit"] {
+    background: #000000;
+    color: #ffff00;
+    border: 2px solid #ffff00;
+}
+
+body.alto-contraste th,
+body.alto-contraste td {
+    background: #000000;
+    color: #ffffff;
+    border-color: #ffffff;
+}
+
+body.alto-contraste .site-footer {
+    background: #000000;
+    color: #ffffff;
+    border-top: 2px solid #ffffff;
+}
+
+body.alto-contraste .site-footer h2,
+body.alto-contraste .site-footer h3 {
+    color: #ffffff;
+}
+
+body.alto-contraste form input,
+body.alto-contraste form select,
+body.alto-contraste form textarea {
+    background: #000000;
+    color: #ffffff;
+    border-color: #ffffff;
+}
+
+body.alto-contraste form legend {
+    color: #ffffff;
+}
+
+@media (max-width: 750px) {
+    .header-content {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .hero-content {
+        grid-template-columns: 1fr;
+        padding: 30px 0;
+    }
+
+    .cards-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .form-section {
+        padding: 18px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}

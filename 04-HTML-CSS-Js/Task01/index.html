@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="VivaSaúde: planos de saúde para você, sua família e sua empresa.">
+    <title>VivaSaúde | Cuidar é viver melhor</title>
+    <link rel="icon" type="image/svg+xml" href="img/logo.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+
+<a class="skip-link" href="#conteudo-principal">Pular para o conteúdo principal</a>
+
+<header class="site-header">
+    <div class="container header-content">
+        <a href="index.html" class="logo-link" aria-label="VivaSaúde - Página inicial">
+            <img src="img/logo.svg" alt="" width="200" height="50">
+        </a>
+
+        <nav aria-label="Navegação principal">
+            <ul class="nav-list">
+                <li><a href="index.html" aria-current="page">Início</a></li>
+                <li><a href="planos.html">Nossos planos</a></li>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
+        </nav>
+    </div>
+
+    <div class="accessibility-bar" role="group" aria-label="Controles de acessibilidade">
+        <span>Acessibilidade:</span>
+        <button type="button" id="aumentar-fonte" aria-label="Aumentar tamanho da fonte">A+</button>
+        <button type="button" id="diminuir-fonte" aria-label="Diminuir tamanho da fonte">A-</button>
+        <button type="button" id="alto-contraste" aria-pressed="false">Alto contraste</button>
+    </div>
+</header>
+
+<main id="conteudo-principal">
+
+    <section class="hero">
+        <div class="container hero-content">
+            <div class="hero-text">
+                <p class="eyebrow">Cuidado que acompanha você</p>
+                <h1>Sua saúde merece o melhor cuidado.</h1>
+                <p>Na VivaSaúde, acreditamos que viver bem começa com acesso à saúde de qualidade. Temos planos para você, sua família e sua empresa.</p>
+                <a href="planos.html" class="button button-primary">Conheça nossos planos</a>
+            </div>
+
+            <figure class="hero-image">
+                <img id="banner-principal" src="img/banner-atendimento.png" alt="" width="600" height="400">
+                <figcaption>Cuidar de você é a nossa prioridade.</figcaption>
+                <button type="button" id="filtro-imagem" aria-pressed="false" aria-controls="banner-principal">
+                    Ativar filtro visual
+                </button>
+            </figure>
+        </div>
+    </section>
+
+    <section class="section container">
+        <h2>Por que escolher a VivaSaúde?</h2>
+        <p class="section-description">Oferecemos soluções para cuidar da sua saúde em todos os momentos.</p>
+
+        <div class="cards-grid">
+            <article class="info-card">
+                <h3>Atendimento humanizado</h3>
+                <p>Profissionais preparados para oferecer atenção e acolhimento em cada atendimento.</p>
+            </article>
+
+            <article class="info-card">
+                <h3>Ampla cobertura</h3>
+                <p>Opções de planos para diferentes necessidades e momentos da sua vida.</p>
+            </article>
+
+            <article class="info-card">
+                <h3>Cuidado preventivo</h3>
+                <p>Incentivamos hábitos saudáveis e o acompanhamento regular da sua saúde.</p>
+            </article>
+        </div>
+    </section>
+
+    <section class="emergency-section">
+        <div class="container">
+            <h2>Precisa de atendimento?</h2>
+            <p>Entre em contato com nossa equipe para receber orientações e informações.</p>
+            <a href="contato.html" class="button button-secondary">Fale conosco</a>
+            <p class="emergency-note">Em situações de emergência médica, procure atendimento de urgência ou ligue 192 (SAMU).</p>
+        </div>
+    </section>
+
+</main>
+
+<footer class="site-footer">
+    <div class="container">
+        <h2>VivaSaúde</h2>
+        <p>Central de atendimento: (11) 4000-1234</p>
+        <p>Ouvidoria: ouvidoria@vivasaude.com.br</p>
+        <p>Emergências: SAMU 192</p>
+        <p>&copy; <span id="ano-atual">2026</span> VivaSaúde. Todos os direitos reservados.</p>
+    </div>
+</footer>
+
+</body>
+</html>

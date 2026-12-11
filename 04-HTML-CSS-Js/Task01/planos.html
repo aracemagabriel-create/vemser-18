@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Conheça os planos individuais, familiares e empresariais da VivaSaúde.">
+    <title>Planos e Coberturas | VivaSaúde</title>
+    <link rel="icon" type="image/svg+xml" href="img/logo.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+
+<a class="skip-link" href="#conteudo-principal">Pular para o conteúdo principal</a>
+
+<header class="site-header">
+    <div class="container header-content">
+        <a href="index.html" class="logo-link" aria-label="VivaSaúde - Página inicial">
+            <img src="img/logo.svg" alt="" width="200" height="50">
+        </a>
+
+        <nav aria-label="Navegação principal">
+            <ul class="nav-list">
+                <li><a href="index.html">Início</a></li>
+                <li><a href="planos.html" aria-current="page">Nossos planos</a></li>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
+        </nav>
+    </div>
+
+    <div class="accessibility-bar" role="group" aria-label="Controles de acessibilidade">
+        <span>Acessibilidade:</span>
+        <button type="button" id="aumentar-fonte" aria-label="Aumentar tamanho da fonte">A+</button>
+        <button type="button" id="diminuir-fonte" aria-label="Diminuir tamanho da fonte">A-</button>
+        <button type="button" id="alto-contraste" aria-pressed="false">Alto contraste</button>
+    </div>
+</header>
+
+<main id="conteudo-principal">
+
+    <section class="page-intro">
+        <div class="container">
+            <h1>Encontre o plano ideal para você</h1>
+            <p>Conheça nossas opções de assistência à saúde e escolha aquela que melhor atende às suas necessidades.</p>
+        </div>
+    </section>
+
+    <section class="section container">
+        <h2>Nossas modalidades</h2>
+
+        <div class="cards-grid">
+
+            <article class="info-card">
+                <h3>Plano Individual</h3>
+                <p>Uma opção para quem deseja cuidar da própria saúde com praticidade e segurança.</p>
+                <a href="contato.html" class="text-link">Solicitar proposta</a>
+            </article>
+
+            <article class="info-card">
+                <h3>Plano Familiar</h3>
+                <p>Proteção e cuidado para você e sua família, com opções para diferentes necessidades.</p>
+                <a href="contato.html" class="text-link">Solicitar proposta</a>
+            </article>
+
+            <article class="info-card">
+                <h3>Plano Empresarial</h3>
+                <p>Soluções de assistência à saúde para empresas que valorizam o bem-estar de seus colaboradores.</p>
+                <a href="contato.html" class="text-link">Solicitar proposta</a>
+            </article>
+
+        </div>
+    </section>
+
+    <section class="section table-section">
+        <div class="container">
+            <h2>Prazos de carência e coberturas</h2>
+            <p>Confira os prazos ilustrativos apresentados para cada tipo de procedimento.</p>
+
+            <div class="table-wrapper">
+                <table>
+                    <caption>Exemplo ilustrativo de prazos de carência dos serviços VivaSaúde</caption>
+
+                    <thead>
+                    <tr>
+                        <th scope="col">Procedimento</th>
+                        <th scope="col">Cobertura</th>
+                        <th scope="col">Prazo de carência</th>
+                    </tr>
+                    </thead>
+
+                    <tbody>
+                    <tr>
+                        <th scope="row">Urgência e emergência</th>
+                        <td>Atendimento de urgência e emergência conforme contrato.</td>
+                        <td>24 horas</td>
+                    </tr>
+
+                    <tr>
+                        <th scope="row">Consultas médicas</th>
+                        <td>Consultas com profissionais credenciados.</td>
+                        <td>30 dias</td>
+                    </tr>
+
+                    <tr>
+                        <th scope="row">Exames simples</th>
+                        <td>Exames laboratoriais básicos.</td>
+                        <td>30 dias</td>
+                    </tr>
+
+                    <tr>
+                        <th scope="row">Internações</th>
+                        <td>Internações hospitalares conforme cobertura contratada.</td>
+                        <td>180 dias</td>
+                    </tr>
+
+                    <tr>
+                        <th scope="row">Partos a termo</th>
+                        <td>Assistência obstétrica conforme contrato.</td>
+                        <td>300 dias</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <p class="table-note">
+                Atenção: os prazos apresentados são exemplos ilustrativos para fins acadêmicos.
+                Os prazos reais dependem do contrato e das normas aplicáveis.
+            </p>
+        </div>
+    </section>
+
+    <section class="section container">
+        <h2>Quer conhecer melhor nossos planos?</h2>
+        <p>Entre em contato com nossa equipe e solicite uma proposta.</p>
+        <a href="contato.html" class="button button-primary">Solicitar atendimento</a>
+    </section>
+
+</main>
+
+<footer class="site-footer">
+    <div class="container">
+        <h2>VivaSaúde</h2>
+        <p>Central de atendimento: (11) 4000-1234</p>
+        <p>Ouvidoria: ouvidoria@vivasaude.com.br</p>
+        <p>Emergências: SAMU 192</p>
+        <p>&copy; <span id="ano-atual">2026</span> VivaSaúde. Todos os direitos reservados.</p>
+    </div>
+</footer>
+
+</body>
+</html>
