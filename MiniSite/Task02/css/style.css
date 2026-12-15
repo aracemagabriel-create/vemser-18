@@ -1,0 +1,518 @@
+
+:root {
+    --cor-fundo: #f4f6f8;
+    --cor-principal: #101820;
+    --cor-secundaria: #172b3a;
+    --cor-destaque: #f5b400;
+    --cor-texto: #222222;
+    --cor-branco: #ffffff;
+    --sombra: 0 4px 12px rgba(0, 0, 0, 0.10);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+    line-height: 1.6;
+    min-height: 100vh;
+}
+
+button,
+input {
+    font: inherit;
+}
+
+button,
+a {
+    -webkit-tap-highlight-color: transparent;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible {
+    outline: 3px solid #e09b00;
+    outline-offset: 4px;
+}
+
+.skip-link {
+    position: absolute;
+    top: -100px;
+    left: 10px;
+    background-color: var(--cor-destaque);
+    color: var(--cor-principal);
+    padding: 12px;
+    z-index: 1000;
+    font-weight: bold;
+}
+
+.skip-link:focus {
+    top: 10px;
+}
+
+header {
+    background-color: var(--cor-principal);
+    color: var(--cor-branco);
+    padding: 20px 8%;
+}
+
+.cabecalho {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+header h1 {
+    color: var(--cor-destaque);
+    font-size: 30px;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: var(--cor-branco);
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.2s;
+}
+
+nav a:hover {
+    color: var(--cor-destaque);
+}
+
+.acessibilidade {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.acessibilidade button {
+    min-width: 44px;
+    min-height: 44px;
+    padding: 8px 14px;
+    border: 2px solid var(--cor-destaque);
+    border-radius: 5px;
+    background-color: var(--cor-destaque);
+    color: var(--cor-principal);
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.acessibilidade button:hover {
+    background-color: #d99e00;
+}
+
+main {
+    width: 84%;
+    max-width: 1200px;
+    margin: 30px auto;
+}
+
+section {
+    background-color: var(--cor-branco);
+    padding: 35px;
+    margin-bottom: 30px;
+    border-radius: 10px;
+    box-shadow: var(--sombra);
+    scroll-margin-top: 20px;
+}
+
+.banner {
+    background: linear-gradient(120deg, #101820, #24465b);
+    color: var(--cor-branco);
+    padding: 80px 45px;
+    min-height: 300px;
+    display: flex;
+    align-items: center;
+}
+
+.banner-conteudo {
+    max-width: 650px;
+}
+
+.destaque {
+    color: var(--cor-destaque);
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.banner h2 {
+    color: var(--cor-branco);
+    font-size: clamp(30px, 5vw, 48px);
+    margin: 12px 0;
+    line-height: 1.2;
+}
+
+.banner p {
+    font-size: 18px;
+    margin-bottom: 25px;
+    max-width: 60ch;
+}
+
+.botao-destaque {
+    display: inline-block;
+    background-color: var(--cor-destaque);
+    color: var(--cor-principal);
+    text-decoration: none;
+    font-weight: bold;
+    padding: 12px 22px;
+    border-radius: 5px;
+    min-height: 44px;
+}
+
+.botao-destaque:hover {
+    background-color: #d99e00;
+}
+
+.titulo-secao {
+    margin-bottom: 25px;
+}
+
+.titulo-secao span {
+    color: #986700;
+    font-weight: bold;
+    font-size: 13px;
+    letter-spacing: 1.5px;
+}
+
+.titulo-secao h2 {
+    color: var(--cor-principal);
+    font-size: 30px;
+    margin: 5px 0;
+}
+
+.titulo-secao p {
+    max-width: 65ch;
+}
+
+.busca {
+    margin-bottom: 25px;
+}
+
+.busca label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.busca input {
+    width: 100%;
+    min-height: 48px;
+    padding: 12px;
+    border: 1px solid #888888;
+    border-radius: 6px;
+    background-color: white;
+    color: #222222;
+}
+
+.grade-noticias {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+    align-items: start;
+}
+
+.card-noticia {
+    width: 100%;
+    min-width: 0;
+    background-color: var(--cor-branco);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: var(--sombra);
+    transition: transform 0.3s;
+}
+
+.card-noticia:hover {
+    transform: translateY(-5px);
+}
+
+.card-noticia img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+}
+
+.card-noticia h3 {
+    color: var(--cor-principal);
+    padding: 15px 15px 5px;
+    font-size: 20px;
+}
+
+.card-noticia p {
+    padding: 5px 15px 15px;
+}
+
+.card-noticia button {
+    background-color: var(--cor-destaque);
+    color: var(--cor-principal);
+    border: none;
+    min-height: 44px;
+    padding: 10px 16px;
+    margin: 0 15px 15px;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.card-noticia button:hover {
+    background-color: #d99e00;
+}
+
+.secao-esporte {
+    border-left: 5px solid var(--cor-destaque);
+}
+
+.informacoes-esporte {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.informacao {
+    background-color: #f4f6f8;
+    border-radius: 8px;
+    padding: 22px;
+}
+
+.informacao h3 {
+    color: var(--cor-principal);
+    margin-bottom: 10px;
+}
+
+.texto-sobre {
+    max-width: 75ch;
+    margin-bottom: 15px;
+}
+
+footer {
+    background-color: var(--cor-principal);
+    color: var(--cor-branco);
+    text-align: center;
+    padding: 35px 20px;
+}
+
+footer h2 {
+    color: var(--cor-destaque);
+    margin-bottom: 10px;
+}
+
+footer nav {
+    justify-content: center;
+    margin: 20px 0;
+}
+
+footer p {
+    margin-top: 10px;
+}
+
+/* Classificação */
+
+.tabela-container {
+    overflow-x: auto;
+}
+
+.tabela-container h3 {
+    margin-bottom: 15px;
+    color: var(--cor-principal);
+}
+
+.tabela-classificacao {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+    min-width: 500px;
+}
+
+.tabela-classificacao th {
+    background-color: var(--cor-principal);
+    color: white;
+    padding: 14px 10px;
+}
+
+.tabela-classificacao td {
+    padding: 14px 10px;
+    border-bottom: 1px solid #dddddd;
+}
+
+.tabela-classificacao tbody tr:nth-child(even) {
+    background-color: #f0f2f4;
+}
+
+.tabela-classificacao tbody tr:hover {
+    background-color: #fff0bd;
+}
+
+.aviso-tabela {
+    margin-top: 15px;
+    font-size: 13px;
+    color: #666666;
+}
+
+/* Curiosidades */
+
+.grade-curiosidades {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.card-curiosidade {
+    background-color: #f4f6f8;
+    padding: 22px;
+    border-radius: 8px;
+    border-left: 4px solid var(--cor-destaque);
+    transition: transform 0.3s;
+}
+
+.card-curiosidade:hover {
+    transform: translateY(-4px);
+}
+
+.icone-curiosidade {
+    display: block;
+    font-size: 34px;
+    margin-bottom: 12px;
+}
+
+.card-curiosidade h3 {
+    color: var(--cor-principal);
+    margin-bottom: 10px;
+}
+
+/* Alto contraste */
+
+body.alto-contraste {
+    background-color: #000000 !important;
+    color: #ffffff !important;
+}
+
+body.alto-contraste header,
+body.alto-contraste footer,
+body.alto-contraste section,
+body.alto-contraste .banner,
+body.alto-contraste .informacao,
+body.alto-contraste .card-noticia,
+body.alto-contraste .card-curiosidade,
+body.alto-contraste .tabela-container {
+    background: #000000 !important;
+    color: #ffffff !important;
+    border: 2px solid #ffff00 !important;
+}
+
+body.alto-contraste h1,
+body.alto-contraste h2,
+body.alto-contraste h3,
+body.alto-contraste p,
+body.alto-contraste span,
+body.alto-contraste label,
+body.alto-contraste nav a,
+body.alto-contraste .titulo-secao span,
+body.alto-contraste .aviso-tabela {
+    color: #ffff00 !important;
+}
+
+body.alto-contraste button,
+body.alto-contraste .botao-destaque {
+    background: #ffff00 !important;
+    color: #000000 !important;
+    border: 2px solid #ffff00 !important;
+}
+
+body.alto-contraste input {
+    background: #000000 !important;
+    color: #ffffff !important;
+    border: 2px solid #ffff00 !important;
+}
+
+body.alto-contraste .tabela-classificacao th,
+body.alto-contraste .tabela-classificacao td {
+    background: #000000 !important;
+    color: #ffff00 !important;
+    border: 1px solid #ffff00;
+}
+
+/* Responsividade */
+
+@media (max-width: 900px) {
+    .grade-noticias,
+    .informacoes-esporte {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .cabecalho {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
+@media (max-width: 600px) {
+    header {
+        padding: 20px 5%;
+    }
+
+    .cabecalho {
+        align-items: center;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .acessibilidade {
+        justify-content: center;
+    }
+
+    main {
+        width: 94%;
+    }
+
+    section {
+        padding: 22px;
+    }
+
+    .banner {
+        padding: 45px 25px;
+    }
+
+    .grade-noticias,
+    .informacoes-esporte,
+    .grade-curiosidades {
+        grid-template-columns: 1fr;
+    }
+
+    .titulo-secao h2 {
+        font-size: 25px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+    }
+}

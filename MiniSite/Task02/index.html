@@ -1,0 +1,328 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Arena Sports: notícias, resultados, campeonatos e novidades do mundo esportivo.">
+    <meta name="theme-color" content="#101820">
+
+    <title>Arena Sports | Portal Esportivo</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+<a href="#conteudo-principal" class="skip-link">Pular para o conteúdo</a>
+
+<header>
+    <div class="cabecalho">
+        <h1>Arena Sports</h1>
+
+        <nav aria-label="Navegação principal">
+            <a href="#inicio">Início</a>
+            <a href="#noticias">Notícias</a>
+            <a href="#futebol">Futebol</a>
+            <a href="#basquete">Basquete</a>
+            <a href="#tenis">Tênis</a>
+            <a href="#jogos">Jogos</a>
+            <a href="#classificacao">Classificação</a>
+            <a href="#curiosidades">Curiosidades</a>
+        </nav>
+    </div>
+
+    <div class="acessibilidade">
+        <span>Acessibilidade:</span>
+        <button type="button" id="diminuir-fonte" aria-label="Diminuir tamanho da fonte">A-</button>
+        <button type="button" id="aumentar-fonte" aria-label="Aumentar tamanho da fonte">A+</button>
+        <button type="button" id="botao-contraste" aria-pressed="false">Alto contraste</button>
+    </div>
+</header>
+
+<main id="conteudo-principal">
+
+    <section id="inicio" class="banner">
+        <div class="banner-conteudo">
+            <span class="destaque">PORTAL ESPORTIVO</span>
+            <h2>O esporte acontece aqui!</h2>
+            <p>
+                Notícias, resultados, curiosidades e tudo o que acontece
+                no universo esportivo em um só lugar.
+            </p>
+            <a href="#noticias" class="botao-destaque">Explorar notícias</a>
+        </div>
+    </section>
+
+    <section id="noticias">
+        <div class="titulo-secao">
+            <span>FIQUE INFORMADO</span>
+            <h2>Últimas notícias</h2>
+            <p>Acompanhe os principais assuntos do mundo esportivo.</p>
+        </div>
+
+        <div class="busca">
+            <label for="busca-noticias">Pesquisar notícias</label>
+            <input
+                    type="search"
+                    id="busca-noticias"
+                    placeholder="Digite um esporte ou assunto..."
+            >
+        </div>
+
+        <div id="lista-noticias" class="grade-noticias">
+            <p>Carregando notícias...</p>
+        </div>
+    </section>
+
+    <section id="futebol" class="secao-esporte">
+        <div class="titulo-secao">
+            <span>PAIXÃO NACIONAL</span>
+            <h2>Futebol</h2>
+            <p>
+                Acompanhe os principais campeonatos, clubes, jogadores
+                e acontecimentos do futebol brasileiro e internacional.
+            </p>
+        </div>
+
+        <div class="informacoes-esporte">
+            <article class="informacao">
+                <h3>Campeonatos</h3>
+                <p>
+                    Fique por dentro do Brasileirão, Copa do Brasil,
+                    Libertadores e dos principais torneios internacionais.
+                </p>
+            </article>
+
+            <article class="informacao">
+                <h3>Clubes e jogadores</h3>
+                <p>
+                    Acompanhe contratações, transferências, escalações,
+                    desempenho e novidades dos grandes clubes.
+                </p>
+            </article>
+
+            <article class="informacao">
+                <h3>Análises e resultados</h3>
+                <p>
+                    Confira análises de partidas, estatísticas,
+                    classificações e destaques das rodadas.
+                </p>
+            </article>
+        </div>
+    </section>
+
+    <section id="basquete" class="secao-esporte">
+        <div class="titulo-secao">
+            <span>EMOÇÃO NAS QUADRAS</span>
+            <h2>Basquete</h2>
+            <p>
+                Notícias da NBA, competições nacionais, grandes jogadores
+                e os principais acontecimentos do basquete mundial.
+            </p>
+        </div>
+
+        <div class="informacoes-esporte">
+            <article class="informacao">
+                <h3>NBA</h3>
+                <p>
+                    Acompanhe os times, jogadores, resultados
+                    e destaques da principal liga de basquete do mundo.
+                </p>
+            </article>
+
+            <article class="informacao">
+                <h3>Basquete brasileiro</h3>
+                <p>
+                    Conheça as novidades do NBB e o desenvolvimento
+                    do basquete no Brasil.
+                </p>
+            </article>
+
+            <article class="informacao">
+                <h3>Estatísticas</h3>
+                <p>
+                    Confira pontos, rebotes, assistências e o desempenho
+                    dos atletas nas partidas.
+                </p>
+            </article>
+        </div>
+    </section>
+
+    <section id="tenis" class="secao-esporte">
+        <div class="titulo-secao">
+            <span>GRANDES COMPETIÇÕES</span>
+            <h2>Tênis</h2>
+            <p>
+                Acompanhe os principais torneios, atletas e novidades
+                do circuito internacional de tênis.
+            </p>
+        </div>
+
+        <div class="informacoes-esporte">
+            <article class="informacao">
+                <h3>Grand Slams</h3>
+                <p>
+                    Notícias de Wimbledon, Roland Garros,
+                    US Open e Australian Open.
+                </p>
+            </article>
+
+            <article class="informacao">
+                <h3>Atletas</h3>
+                <p>
+                    Acompanhe os principais tenistas,
+                    rankings e desempenho nas competições.
+                </p>
+            </article>
+
+            <article class="informacao">
+                <h3>Competições</h3>
+                <p>
+                    Confira resultados, confrontos e novidades
+                    dos torneios ao redor do mundo.
+                </p>
+            </article>
+        </div>
+    </section>
+
+    <section id="jogos">
+        <div class="titulo-secao">
+            <span>ACOMPANHE AS PARTIDAS</span>
+            <h2>Próximos jogos</h2>
+            <p>Consulte partidas e eventos esportivos disponíveis.</p>
+        </div>
+
+        <div id="lista-jogos" class="grade-noticias" aria-live="polite">
+            <p>Carregando jogos...</p>
+        </div>
+    </section>
+
+    <section id="classificacao">
+        <div class="titulo-secao">
+            <span>ACOMPANHE OS RESULTADOS</span>
+            <h2>Classificação dos campeonatos</h2>
+            <p>Confira exemplos de classificação e desempenho dos clubes.</p>
+        </div>
+
+        <div class="tabela-container">
+            <h3>Campeonato Brasileiro</h3>
+
+            <table class="tabela-classificacao">
+                <thead>
+                <tr>
+                    <th>Pos.</th>
+                    <th>Clube</th>
+                    <th>PTS</th>
+                    <th>J</th>
+                    <th>V</th>
+                    <th>E</th>
+                    <th>D</th>
+                </tr>
+                </thead>
+
+                <tbody>
+                <tr><td>1</td><td>Flamengo</td><td>75</td><td>38</td><td>23</td><td>6</td><td>9</td></tr>
+                <tr><td>2</td><td>Palmeiras</td><td>73</td><td>38</td><td>22</td><td>7</td><td>9</td></tr>
+                <tr><td>3</td><td>Botafogo</td><td>70</td><td>38</td><td>21</td><td>7</td><td>10</td></tr>
+                <tr><td>4</td><td>São Paulo</td><td>65</td><td>38</td><td>19</td><td>8</td><td>11</td></tr>
+                <tr><td>5</td><td>Corinthians</td><td>60</td><td>38</td><td>17</td><td>9</td><td>12</td></tr>
+                </tbody>
+            </table>
+
+            <p class="aviso-tabela">
+                Dados ilustrativos para demonstração do portal.
+                Não representam a classificação oficial atual.
+            </p>
+        </div>
+    </section>
+
+    <section id="curiosidades">
+        <div class="titulo-secao">
+            <span>VOCÊ SABIA?</span>
+            <h2>Curiosidades esportivas</h2>
+            <p>Descubra fatos interessantes sobre diferentes modalidades.</p>
+        </div>
+
+        <div class="grade-curiosidades">
+
+            <article class="card-curiosidade">
+                <span class="icone-curiosidade">⚽</span>
+                <h3>Futebol</h3>
+                <p>
+                    Uma partida oficial de futebol adulto tem dois tempos
+                    de 45 minutos, além dos acréscimos determinados pela arbitragem.
+                </p>
+            </article>
+
+            <article class="card-curiosidade">
+                <span class="icone-curiosidade">🏀</span>
+                <h3>Basquete</h3>
+                <p>
+                    A altura oficial do aro de basquete é de aproximadamente
+                    3,05 metros em relação ao chão.
+                </p>
+            </article>
+
+            <article class="card-curiosidade">
+                <span class="icone-curiosidade">🎾</span>
+                <h3>Tênis</h3>
+                <p>
+                    Existem quatro grandes torneios conhecidos como Grand Slams:
+                    Australian Open, Roland Garros, Wimbledon e US Open.
+                </p>
+            </article>
+
+            <article class="card-curiosidade">
+                <span class="icone-curiosidade">🏃</span>
+                <h3>Maratona</h3>
+                <p>
+                    A distância oficial de uma maratona é de
+                    42,195 quilômetros.
+                </p>
+            </article>
+
+        </div>
+    </section>
+
+    <section id="sobre">
+        <div class="titulo-secao">
+            <span>SOBRE O PORTAL</span>
+            <h2>Conheça o Arena Sports</h2>
+        </div>
+
+        <p class="texto-sobre">
+            O Arena Sports é um portal dedicado aos apaixonados por esportes.
+            Nosso objetivo é reunir informações sobre diferentes modalidades,
+            apresentar notícias, divulgar competições e facilitar o acesso
+            às principais novidades do cenário esportivo.
+        </p>
+
+        <p class="texto-sobre">
+            Com uma navegação simples, conteúdo organizado e recursos
+            de acessibilidade, queremos proporcionar uma experiência
+            agradável para todos os visitantes.
+        </p>
+    </section>
+
+</main>
+
+<footer id="contato">
+    <h2>Arena Sports</h2>
+
+    <p>Seu portal de notícias e informações esportivas.</p>
+
+    <nav aria-label="Links do rodapé">
+        <a href="#inicio">Início</a>
+        <a href="#noticias">Notícias</a>
+        <a href="#classificacao">Classificação</a>
+        <a href="#curiosidades">Curiosidades</a>
+        <a href="#sobre">Sobre nós</a>
+    </nav>
+
+    <p>&copy; <span id="ano-atual">2026</span> Arena Sports. Todos os direitos reservados.</p>
+</footer>
+
+</body>
+</html>
